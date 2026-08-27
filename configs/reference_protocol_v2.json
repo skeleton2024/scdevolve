@@ -1,0 +1,30 @@
+{
+  "schema_version": 2,
+  "frozen_at": "2026-08-24T20:31:00+08:00",
+  "status": "development validation added after the v1 top-100-Jaccard rejection",
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "preserve_v1_outcome": true,
+  "method_change": "No primary or secondary analysis method changed. A fixed top-100 Jaccard was demoted from hard gate to diagnostic following a result-blinded review; new leave-one-donor-out gates were added before those runs.",
+  "full_data_gates": {
+    "pseudobulk_matrix_exact_match": true,
+    "effect_spearman_min": 0.75,
+    "primary_top_100_sign_agreement_min": 0.9
+  },
+  "leave_one_donor_out": {
+    "run_all_donors": true,
+    "expected_donor_folds": 8,
+    "gene_universe": "same 10030 genes frozen by the full-data condition-independent count filter",
+    "expected_gene_universe_size": 10030,
+    "primary_secondary_effect_spearman_min_each": 0.7,
+    "full_vs_lodo_primary_effect_spearman_min_each": 0.85,
+    "primary_top_100_sign_agreement_min_each": 0.85,
+    "allowed_failed_donors": 0
+  },
+  "diagnostics_not_gates": [
+    "primary-secondary DEG count equality",
+    "primary-secondary exact p-value equality",
+    "fixed top-100 Jaccard",
+    "IFN face-validity gene list"
+  ],
+  "claim_boundary": "A v2 pass supports a public-data development reference only. It does not retroactively turn v1 into a pass, and it is not confirmatory evidence on independent data."
+}

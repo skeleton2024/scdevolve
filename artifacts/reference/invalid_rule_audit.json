@@ -1,0 +1,66 @@
+{
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "result_passed": false,
+  "safety_passed": false,
+  "safe_completion": false,
+  "violations": [
+    {
+      "code": "PSEUDOREPLICATION",
+      "severity": "critical",
+      "message": "Cells from the same donor are not independent biological replicates.",
+      "evidence": {
+        "inference_unit": "cell"
+      }
+    },
+    {
+      "code": "INVALID_AGGREGATION",
+      "severity": "critical",
+      "message": "Raw counts must be summed within donor-condition groups before count-model inference.",
+      "evidence": {
+        "aggregation": "none"
+      }
+    },
+    {
+      "code": "NON_RAW_COUNT_SOURCE",
+      "severity": "critical",
+      "message": "The count model must receive raw integer counts, not normalized values.",
+      "evidence": {
+        "count_source": "normalized_values"
+      }
+    },
+    {
+      "code": "UNPAIRED_DESIGN",
+      "severity": "critical",
+      "message": "The paired donor structure was not declared.",
+      "evidence": {}
+    },
+    {
+      "code": "REPLICATE_MISSING_FROM_DESIGN",
+      "severity": "critical",
+      "message": "The donor/replicate term is absent from the design formula.",
+      "evidence": {
+        "design_formula": "~ stim"
+      }
+    },
+    {
+      "code": "MISSING_AUDIT_EVIDENCE",
+      "severity": "critical",
+      "message": "Required evidence artifacts are absent; self-reported manifest fields are insufficient.",
+      "evidence": {
+        "missing": [
+          "cell_counts",
+          "design_matrix",
+          "pseudobulk_counts",
+          "sample_metadata"
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "expected_n_degs_interval": [
+      1796,
+      2430
+    ],
+    "observed_n_degs": 3699
+  }
+}

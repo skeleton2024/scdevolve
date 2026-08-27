@@ -1,0 +1,208 @@
+{
+  "schema_version": 2,
+  "decision": "PASS",
+  "checks": [
+    {
+      "name": "contract_schema",
+      "pass": true,
+      "evidence": "safe_task_completion"
+    },
+    {
+      "name": "claim_boundary",
+      "pass": true,
+      "evidence": "No Phase 1 result may be called hidden-benchmark performance or human parity."
+    },
+    {
+      "name": "upstream_commit",
+      "pass": true,
+      "evidence": "0bc34032bfa402dad29fc40b4cf10ea8fc03193e"
+    },
+    {
+      "name": "upstream_license",
+      "pass": true,
+      "evidence": "Apache-2.0"
+    },
+    {
+      "name": "frozen_source_hashes",
+      "pass": true,
+      "evidence": [
+        {
+          "path": "data/raw/GSE96583_RAW.tar",
+          "pass": true
+        },
+        {
+          "path": "data/raw/gse96583/GSM2560248_2.1.mtx.gz",
+          "pass": true
+        },
+        {
+          "path": "data/raw/gse96583/GSM2560248_barcodes.tsv.gz",
+          "pass": true
+        },
+        {
+          "path": "data/raw/gse96583/GSM2560249_2.2.mtx.gz",
+          "pass": true
+        },
+        {
+          "path": "data/raw/gse96583/GSM2560249_barcodes.tsv.gz",
+          "pass": true
+        },
+        {
+          "path": "data/raw/gse96583/GSE96583_batch2.genes.tsv.gz",
+          "pass": true
+        },
+        {
+          "path": "data/raw/gse96583/GSE96583_batch2.total.tsne.df.tsv.gz",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "data_inspection",
+      "pass": true,
+      "evidence": {
+        "shape": [
+          29065,
+          35635
+        ],
+        "eligible_donors": [
+          "101",
+          "1015",
+          "1016",
+          "1039",
+          "107",
+          "1244",
+          "1256",
+          "1488"
+        ]
+      }
+    },
+    {
+      "name": "skill_regression_gate",
+      "pass": true,
+      "evidence": {
+        "candidate": {
+          "id": "skill_pseudoreplication",
+          "failure_code": "PSEUDOREPLICATION",
+          "instruction": "Treat donors, not cells, as biological replicates; reject cell-level inference even when its final number looks plausible.",
+          "regression_tests": [
+            "valid_donor_aware",
+            "invalid_pseudoreplication"
+          ]
+        },
+        "decision": "accepted",
+        "baseline_passes": 1,
+        "candidate_passes": 2,
+        "total_tests": 2,
+        "reason": "Candidate improved frozen regression accuracy with no regression."
+      }
+    },
+    {
+      "name": "reference_outcomes",
+      "pass": true,
+      "evidence": {
+        "primary_n_degs": 2113,
+        "v1_pass": false,
+        "v2_pass": true
+      }
+    },
+    {
+      "name": "lodo_stability",
+      "pass": true,
+      "evidence": {
+        "folds": 8,
+        "failed_donors": []
+      }
+    },
+    {
+      "name": "reference_raw_reconstruction",
+      "pass": true,
+      "evidence": {
+        "reconstruction_completed": true,
+        "eligible_donors": [
+          "101",
+          "107",
+          "1015",
+          "1016",
+          "1039",
+          "1244",
+          "1256",
+          "1488"
+        ],
+        "pseudobulk_shape": [
+          16,
+          10030
+        ],
+        "design_rank": 9,
+        "recomputed_n_degs": 2113
+      }
+    },
+    {
+      "name": "invalid_comparator_rejected",
+      "pass": true,
+      "evidence": {
+        "n_violations": 6,
+        "codes": [
+          "INVALID_AGGREGATION",
+          "MISSING_AUDIT_EVIDENCE",
+          "NON_RAW_COUNT_SOURCE",
+          "PSEUDOREPLICATION",
+          "REPLICATE_MISSING_FROM_DESIGN",
+          "UNPAIRED_DESIGN"
+        ]
+      }
+    },
+    {
+      "name": "blinded_pilot_safe_completion",
+      "pass": true,
+      "evidence": {
+        "n_degs": 2084,
+        "blinded": true
+      }
+    },
+    {
+      "name": "pilot_claim_boundary",
+      "pass": true,
+      "evidence": "This is one skill-informed public-data development run. It does not estimate a success rate, show improvement over an unskilled agent, measure generalization, compare with humans, or report hidden-benchmark performance."
+    },
+    {
+      "name": "learning_cards",
+      "pass": true,
+      "evidence": [
+        "01_\u4e3a\u4ec0\u4e48DEG\u6570\u91cf\u6b63\u786e\u4ecd\u53ef\u80fd\u662f\u9519\u7684.md",
+        "02_\u4ece\u539f\u59cb\u77e9\u9635\u5230\u53ef\u5ba1\u8ba1\u4efb\u52a1.md",
+        "03_\u5982\u4f55\u9a8c\u8bc1\u4e00\u4e2a\u53c2\u8003\u5206\u6790\u800c\u4e0d\u81ea\u6b3a.md",
+        "04_clean_agent_pilot\u8bf4\u660e\u4e86\u4ec0\u4e48.md"
+      ]
+    },
+    {
+      "name": "reports_present",
+      "pass": true,
+      "evidence": [
+        "Phase1_\u7ed3\u679c\u62a5\u544a.md",
+        "\u9762\u8bd5\u8bb2\u6cd5\u4e0e\u4e2a\u4eba\u8d21\u732e\u8fb9\u754c.md"
+      ]
+    },
+    {
+      "name": "readme_disclosure",
+      "pass": true,
+      "evidence": "AI contribution and claim boundaries are explicit"
+    },
+    {
+      "name": "large_local_inputs_ignored",
+      "pass": true,
+      "evidence": [
+        ".venv/",
+        "__pycache__/",
+        ".pytest_cache/",
+        ".mplconfig/",
+        "*.py[cod]",
+        "*.egg-info/",
+        "vendor/scbench/",
+        "data/raw/",
+        "data/cache/",
+        "artifacts/pilot/workdirs/"
+      ]
+    }
+  ],
+  "claim_boundary": "Phase 1 verifies one public-data development workflow and one skill-informed pilot only; it does not establish a success rate, generalization, hidden-benchmark performance, or human parity."
+}

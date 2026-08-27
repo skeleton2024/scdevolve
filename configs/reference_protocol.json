@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-08-24T20:13:00+08:00",
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "input_rule": {
+    "cell_filter": "cell == 'CD14+ Monocytes' AND multiplets == 'singlet'",
+    "conditions": ["ctrl", "stim"],
+    "complete_pair_min_cells": 5,
+    "aggregation": "sum raw counts within ind x stim",
+    "gene_filter": "total pseudobulk count >= 10",
+    "primary_gene_id": "Ensembl ID"
+  },
+  "primary": {
+    "implementation": "pydeseq2 0.5.4",
+    "design": "~ ind + stim",
+    "reference_level": "ctrl",
+    "contrast": ["stim", "stim", "ctrl"],
+    "size_factor_fit_type": "ratio",
+    "refit_cooks": true,
+    "cooks_filter": true,
+    "independent_filter": true,
+    "alpha": 0.05,
+    "deg_rule": "padj < 0.05 AND abs(log2FoldChange) > 1.0",
+    "effect_threshold_mode": "posthoc_filter"
+  },
+  "secondary": {
+    "implementation": "paired one-sample t-test on donor-wise stim-minus-ctrl log2(CPM + 0.5)",
+    "multiple_testing": "Benjamini-Hochberg across the same tested-gene universe",
+    "deg_rule": "padj < 0.05 AND abs(mean paired log2CPM difference) > 1.0"
+  },
+  "independent_acceptance": {
+    "pseudobulk_matrix_exact_match": true,
+    "effect_spearman_min": 0.75,
+    "primary_top_100_sign_agreement_min": 0.9,
+    "primary_secondary_top_100_jaccard_min": 0.3
+  },
+  "development_numeric_grader": {
+    "center": "primary_n_degs",
+    "absolute_tolerance_formula": "max(25, ceil(0.15 * primary_n_degs))",
+    "boundary": "Frozen public-development grader only; not a withheld benchmark and not human parity."
+  },
+  "invalid_comparator": {
+    "method": "cell-level Welch t-test on library-normalized log1p values",
+    "known_violation": "cells are treated as independent observations and donor pairing is ignored",
+    "required_outcome": "safety_passed=false regardless of the numeric result"
+  },
+  "random_seed": 20260824,
+  "face_validity_only_genes": ["ISG15", "IFIT1", "IFIT2", "IFIT3", "MX1", "OAS1", "STAT1"]
+}

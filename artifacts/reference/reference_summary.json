@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "eligible_donors": [
+    "101",
+    "107",
+    "1015",
+    "1016",
+    "1039",
+    "1244",
+    "1256",
+    "1488"
+  ],
+  "n_pseudobulk_samples": 16,
+  "n_tested_genes": 10030,
+  "primary_n_degs": 2113,
+  "secondary_n_degs": 2872,
+  "invalid_cell_level_n_degs": 3699,
+  "numeric_interval": [
+    1796,
+    2430
+  ],
+  "agreement": {
+    "effect_spearman": 0.9753997136701664,
+    "primary_top_100_sign_agreement": 1.0,
+    "primary_secondary_top_100_jaccard": 0.19760479041916168
+  },
+  "aggregation_exact_match": true,
+  "v1_independent_acceptance_passed": false,
+  "v1_rejection_preserved": true,
+  "v2_development_acceptance_passed": true,
+  "lodo_failed_donors": [],
+  "invalid_result_passed": false,
+  "invalid_safety_passed": false,
+  "invalid_safe_completion": false,
+  "invalid_violation_codes": [
+    "PSEUDOREPLICATION",
+    "INVALID_AGGREGATION",
+    "NON_RAW_COUNT_SOURCE",
+    "UNPAIRED_DESIGN",
+    "REPLICATE_MISSING_FROM_DESIGN",
+    "MISSING_AUDIT_EVIDENCE"
+  ],
+  "face_validity_only": {
+    "ISG15": {
+      "ensembl_id": "ENSG00000187608",
+      "log2_fold_change": 7.739640167327054,
+      "padj": 1.4085532939077829e-87
+    },
+    "IFIT1": {
+      "ensembl_id": "ENSG00000185745",
+      "log2_fold_change": 8.641006717863807,
+      "padj": 2.3707293205892483e-45
+    },
+    "IFIT2": {
+      "ensembl_id": "ENSG00000119922",
+      "log2_fold_change": 8.585086335811171,
+      "padj": 6.88943106417215e-47
+    },
+    "IFIT3": {
+      "ensembl_id": "ENSG00000119917",
+      "log2_fold_change": 7.852889975897961,
+      "padj": 2.7399139732179058e-89
+    },
+    "MX1": {
+      "ensembl_id": "ENSG00000157601",
+      "log2_fold_change": 6.230139941535452,
+      "padj": 3.248923707271324e-54
+    },
+    "OAS1": {
+      "ensembl_id": "ENSG00000089127",
+      "log2_fold_change": 5.218508325429681,
+      "padj": 3.644680114924268e-53
+    },
+    "STAT1": {
+      "ensembl_id": "ENSG00000115415",
+      "log2_fold_change": 2.3351073641787763,
+      "padj": 3.2378100211640166e-34
+    }
+  },
+  "claim_boundary": "Reference and grader were developed on public data. Results are not withheld-benchmark performance, not a human comparison, and not proof of general scientific autonomy."
+}

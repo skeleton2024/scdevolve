@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/latchbio/scbench",
+  "commit": "0bc34032bfa402dad29fc40b4cf10ea8fc03193e",
+  "commit_date": "2026-06-10T13:18:48-07:00",
+  "license": "Apache-2.0",
+  "local_reference": "vendor/scbench",
+  "canonical_de_task": "evals/differential_expression/DE01_pseudobulk_de.json",
+  "boundary": "The public example and upstream trajectories are development references only. The withheld benchmark is not available and no score on it is claimed."
+}
+

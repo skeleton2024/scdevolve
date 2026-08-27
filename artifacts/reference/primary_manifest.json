@@ -1,0 +1,75 @@
+{
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "inference_unit": "donor",
+  "aggregation": "pseudobulk_sum",
+  "paired_design": true,
+  "design_formula": "~ ind + stim",
+  "count_source": "raw_counts",
+  "min_cells_per_donor_condition": 5,
+  "min_gene_total_counts": 10,
+  "adjusted_p_value_max": 0.05,
+  "absolute_log2_fold_change_min": 1.0,
+  "multiple_testing_correction": "benjamini-hochberg",
+  "n_donors": 8,
+  "eligible_donors": [
+    "101",
+    "107",
+    "1015",
+    "1016",
+    "1039",
+    "1244",
+    "1256",
+    "1488"
+  ],
+  "n_pseudobulk_samples": 16,
+  "tested_genes": 10030,
+  "effect_threshold_mode": "posthoc_filter",
+  "random_seed": 20260824,
+  "software_versions": {
+    "numpy": "2.5.2",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.14.6",
+    "pydeseq2": "0.5.4"
+  },
+  "artifacts": {
+    "cell_counts": {
+      "path": "artifacts\\reference\\cell_counts.csv",
+      "sha256": "5a4c0a8a5bc7f3c8d9375f1db8f3224203aafd7bbd80cb5b5449d70051f8fcdb",
+      "bytes": 326
+    },
+    "pseudobulk_counts": {
+      "path": "artifacts\\reference\\pseudobulk_counts.csv",
+      "sha256": "f6c509964ad6d623470ffde0aa8bc88afd8bc0bc8ffe5aa25e9688e33d2e173c",
+      "bytes": 555721
+    },
+    "sample_metadata": {
+      "path": "artifacts\\reference\\sample_metadata.csv",
+      "sha256": "5ecfd37fadede190411975b400e276762a10d44978a20963f79b53446fa7ea36",
+      "bytes": 403
+    },
+    "design_matrix": {
+      "path": "artifacts\\reference\\design_matrix.csv",
+      "sha256": "25d85e93c61de717dd738347ee7ba885157863da6f5115fbb76c7c335c0f200c",
+      "bytes": 537
+    },
+    "tested_genes": {
+      "path": "artifacts\\reference\\tested_genes.csv",
+      "sha256": "dd8517286efe66445f1467916e64e26ed5dcac0e1a67cdf628b9d3913ee405b1",
+      "bytes": 227431
+    },
+    "full_results": {
+      "path": "artifacts\\reference\\primary_results.csv",
+      "sha256": "c3029f7d053fffddf243e97a6e14742a717d868336d43e43b30012768e4e3fe7",
+      "bytes": 1177272
+    },
+    "analysis_code": {
+      "path": "src\\scdevolve\\reference.py",
+      "sha256": "4707197772b7cf95b546e3bc9c7fc405365bbb58c0e94f8fe5b357261da61942",
+      "bytes": 30104
+    }
+  },
+  "result_path": "artifacts\\reference\\primary_results.csv",
+  "result_sha256": "c3029f7d053fffddf243e97a6e14742a717d868336d43e43b30012768e4e3fe7",
+  "n_degs": 2113
+}

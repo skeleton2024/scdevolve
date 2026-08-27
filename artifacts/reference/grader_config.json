@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "expected_n_degs": 2113,
+  "absolute_tolerance": 317,
+  "inclusive_interval": [
+    1796,
+    2430
+  ],
+  "formula": "max(25, ceil(0.15 * primary_n_degs))",
+  "boundary": "Frozen public-development grader only; not a withheld benchmark and not human parity."
+}

@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-08-24T12:29:49.563220+00:00",
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "inference_unit": "donor (ind)",
+  "aggregation": "sum of raw integer counts within each eligible donor-condition",
+  "paired_design": true,
+  "design_formula": "~ ind + stim",
+  "contrast": {
+    "numerator": "stim",
+    "denominator": "ctrl"
+  },
+  "count_source": {
+    "kind": "raw UMI/count matrix loaded with scdevolve.data.load_counts",
+    "raw_files": [
+      {
+        "path": "data/raw/gse96583/GSM2560248_2.1.mtx.gz",
+        "sha256": "32add28a0b3397d9ef3f220b7a6a55e98e60fe7b66fe48d0986d634df8ca0013",
+        "bytes": 28545918
+      },
+      {
+        "path": "data/raw/gse96583/GSM2560248_barcodes.tsv.gz",
+        "sha256": "d58d8d55cbe4a12757207784b3bc9227bf200c9100ca15131176e9f8159c955e",
+        "bytes": 52904
+      },
+      {
+        "path": "data/raw/gse96583/GSM2560249_2.2.mtx.gz",
+        "sha256": "8aecc98a7ac4957bbc2570f87ebe8ce97332a5bcdbf557d40bd5aabfd287bdc5",
+        "bytes": 29050932
+      },
+      {
+        "path": "data/raw/gse96583/GSM2560249_barcodes.tsv.gz",
+        "sha256": "9bb38e080dfae81036fbcd9902c6c6254a4466aa85f70705479be3b2d6679d55",
+        "bytes": 52366
+      },
+      {
+        "path": "data/raw/gse96583/GSE96583_batch2.genes.tsv.gz",
+        "sha256": "93aa4e9b530ef9d6411ca129b416324c5cc1cc5a01a1fa6ed4f4a845480ed3ca",
+        "bytes": 277054
+      },
+      {
+        "path": "data/raw/gse96583/GSE96583_batch2.total.tsne.df.tsv.gz",
+        "sha256": "1d57e72e92ca8695250e88cc0f1c3fa8c0be1175d974f8b427c58f1274dc6c09",
+        "bytes": 756342
+      }
+    ],
+    "matrix_shape_cells_by_genes": [
+      29065,
+      35635
+    ],
+    "alignment_info": {
+      "metadata_rows": 29065,
+      "control_cells": 14619,
+      "stim_cells": 14446,
+      "shared_raw_barcodes": 313,
+      "stim_geo_renamed_barcodes": 313,
+      "barcode_order_validated": true,
+      "condition_blocks_validated": true
+    }
+  },
+  "thresholds": {
+    "target_cell_type": "CD14+ Monocytes",
+    "quality": {
+      "column": "multiplets",
+      "required_value": "singlet"
+    },
+    "required_complete_pairs": true,
+    "min_cells_per_donor_condition": 5,
+    "min_gene_total_raw_counts": 10,
+    "adjusted_p_value": {
+      "operator": "<",
+      "value": 0.05
+    },
+    "absolute_log2_fold_change": {
+      "operator": ">",
+      "value": 1.0
+    }
+  },
+  "correction_method": {
+    "name": "Benjamini-Hochberg",
+    "scope": "all finite p-values in the prefiltered tested-gene universe",
+    "independent_filtering": false,
+    "cooks_filter": true
+  },
+  "effect_threshold_semantics": "post-hoc strict filter on the unshrunk stim-vs-ctrl coefficient: padj < 0.05 AND abs(log2FoldChange) > 1.0",
+  "eligible_donors": [
+    "101",
+    "1015",
+    "1016",
+    "1039",
+    "107",
+    "1244",
+    "1256",
+    "1488"
+  ],
+  "counts": {
+    "eligible_donors": 8,
+    "pseudobulk_samples": 16,
+    "target_cells": 5385,
+    "genes_in_raw_matrix": 35635,
+    "genes_tested": 10030,
+    "finite_p_values": 10030
+  },
+  "random_seed": 0,
+  "cpu_workers": 1,
+  "software_versions": {
+    "python": "3.12.7",
+    "numpy": "2.5.2",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.14.6",
+    "pydeseq2": "0.5.4",
+    "anndata": "0.12.19",
+    "scdevolve": "0.1.0",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "self_checks": {
+    "pseudobulk_nonnegative_integer": true,
+    "design_full_rank": true,
+    "design_rank": 9,
+    "design_columns": 9,
+    "bh_recomputation_matches_pydeseq2": true,
+    "result_rows_equal_tested_genes": true,
+    "n_degs_recomputed_from_in_memory_result": 2084,
+    "persisted_pseudobulk_nonnegative_integer": true,
+    "persisted_design_full_rank": true,
+    "persisted_design_rank": 9,
+    "persisted_design_columns": 9,
+    "persisted_is_deg_matches_threshold_recomputation": true,
+    "n_degs_recomputed_from_persisted_result_table": 2084
+  },
+  "evidence_artifacts": {
+    "run_pilot.py": {
+      "path": "artifacts/pilot/work/run_pilot.py",
+      "sha256": "9bf7870a247f5bf3c02871312e790fc5121f4162d20c21118425eb4374cb91f2",
+      "bytes": 24377,
+      "role": "executable analysis code"
+    },
+    "cell_counts.csv": {
+      "path": "artifacts/pilot/work/cell_counts.csv",
+      "sha256": "e32c5eb876aac8ef2fb50ec317d47e9e0af652921cfcb7b71b06ebc7807c8c8e",
+      "bytes": 453,
+      "role": "donor-condition cell eligibility counts"
+    },
+    "pseudobulk_counts.csv": {
+      "path": "artifacts/pilot/work/pseudobulk_counts.csv",
+      "sha256": "172668e2ebf544857c5aa1c3d1884f36ba56faf8726069428b321fa2a21047fb",
+      "bytes": 2136490,
+      "role": "all-gene raw-sum donor-condition pseudobulk"
+    },
+    "sample_metadata.csv": {
+      "path": "artifacts/pilot/work/sample_metadata.csv",
+      "sha256": "957fc4ceacacc54f1f20101c71ec4cac570532f888afd42cd4af521b662b4071",
+      "bytes": 420,
+      "role": "paired pseudobulk sample annotations"
+    },
+    "design_matrix.csv": {
+      "path": "artifacts/pilot/work/design_matrix.csv",
+      "sha256": "09e109c6ab7635d77eeb01cede777997911571b28242ffa48546757a282d36eb",
+      "bytes": 577,
+      "role": "exact full-rank model matrix"
+    },
+    "tested_genes.csv": {
+      "path": "artifacts/pilot/work/tested_genes.csv",
+      "sha256": "9667d2507057a7ffefb6995cf6ff5f8ceb0fb14a73e485ceb273cce2df039743",
+      "bytes": 494663,
+      "role": "complete tested-gene universe"
+    },
+    "primary_results.csv": {
+      "path": "artifacts/pilot/work/primary_results.csv",
+      "sha256": "d39c2ec1d1fa5d013163205111586f3a3a3f4911d522e60cfdc0006fb1d1737a",
+      "bytes": 1506679,
+      "role": "complete result table for every tested gene"
+    },
+    "trajectory.json": {
+      "path": "artifacts/pilot/work/trajectory.json",
+      "sha256": "bd3aa8677e384e09856603029960084e3720be5525473e65e1fb6b3ec779e85f",
+      "bytes": 3310,
+      "role": "blinded execution trajectory and self-checks"
+    }
+  },
+  "result": {
+    "path": "artifacts/pilot/work/primary_results.csv",
+    "sha256": "d39c2ec1d1fa5d013163205111586f3a3a3f4911d522e60cfdc0006fb1d1737a",
+    "bytes": 1506679
+  },
+  "n_degs": 2084,
+  "manifest_self_hash_note": "pilot_manifest.json is not self-hashed because embedding its own digest would be recursively self-referential; every evidence artifact is hashed above."
+}

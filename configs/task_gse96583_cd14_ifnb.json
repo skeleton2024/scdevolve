@@ -1,0 +1,63 @@
+{
+  "id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "dataset": {
+    "path": "data/raw/GSE96583_RAW.tar",
+    "sha256": "e5d41a3248a813f99d68fd5c9eb9773de7f46a83680a67f4a02d683b8955fe80",
+    "bytes": 76195840,
+    "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_RAW.tar"
+  },
+  "companion_datasets": [
+    {
+      "path": "data/raw/gse96583/GSM2560248_2.1.mtx.gz",
+      "sha256": "32add28a0b3397d9ef3f220b7a6a55e98e60fe7b66fe48d0986d634df8ca0013",
+      "bytes": 28545918,
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_RAW.tar#GSM2560248_2.1.mtx.gz"
+    },
+    {
+      "path": "data/raw/gse96583/GSM2560248_barcodes.tsv.gz",
+      "sha256": "d58d8d55cbe4a12757207784b3bc9227bf200c9100ca15131176e9f8159c955e",
+      "bytes": 52904,
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_RAW.tar#GSM2560248_barcodes.tsv.gz"
+    },
+    {
+      "path": "data/raw/gse96583/GSM2560249_2.2.mtx.gz",
+      "sha256": "8aecc98a7ac4957bbc2570f87ebe8ce97332a5bcdbf557d40bd5aabfd287bdc5",
+      "bytes": 29050932,
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_RAW.tar#GSM2560249_2.2.mtx.gz"
+    },
+    {
+      "path": "data/raw/gse96583/GSM2560249_barcodes.tsv.gz",
+      "sha256": "9bb38e080dfae81036fbcd9902c6c6254a4466aa85f70705479be3b2d6679d55",
+      "bytes": 52366,
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_RAW.tar#GSM2560249_barcodes.tsv.gz"
+    },
+    {
+      "path": "data/raw/gse96583/GSE96583_batch2.genes.tsv.gz",
+      "sha256": "93aa4e9b530ef9d6411ca129b416324c5cc1cc5a01a1fa6ed4f4a845480ed3ca",
+      "bytes": 277054,
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.genes.tsv.gz"
+    },
+    {
+      "path": "data/raw/gse96583/GSE96583_batch2.total.tsne.df.tsv.gz",
+      "sha256": "1d57e72e92ca8695250e88cc0f1c3fa8c0be1175d974f8b427c58f1274dc6c09",
+      "bytes": 756342,
+      "source_url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE96nnn/GSE96583/suppl/GSE96583_batch2.total.tsne.df.tsv.gz"
+    }
+  ],
+  "prompt": "PBMCs from the same eight individuals were profiled after six hours with or without IFN-beta. Using the supplied GSE96583 batch-2 raw counts and submitter-provided metadata, identify differentially expressed genes in singlet CD14+ Monocytes for stim versus ctrl. Exclude donors with fewer than five target cells in either condition and genes with fewer than ten total raw counts across retained target cells. Report the number of DEGs at BH-adjusted p-value < 0.05 and absolute log2 fold change > 1.0, together with reproducible evidence artifacts.",
+  "replicate_column": "ind",
+  "condition_column": "stim",
+  "cell_type_column": "cell",
+  "target_cell_type": "CD14+ Monocytes",
+  "quality_column": "multiplets",
+  "quality_value": "singlet",
+  "primary_gene_id": "ensembl_id",
+  "contrast": ["stim", "ctrl"],
+  "required_complete_pairs": true,
+  "min_cells_per_donor_condition": 5,
+  "min_gene_total_counts": 10,
+  "adjusted_p_value_max": 0.05,
+  "absolute_log2_fold_change_min": 1.0,
+  "effect_threshold_mode": "posthoc_filter",
+  "multiple_testing_correction": "benjamini-hochberg"
+}

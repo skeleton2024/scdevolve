@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "pilot_type": "single skill-informed clean internal-agent run",
+  "blinding": {
+    "reference_outputs_hidden_during_execution": true,
+    "grader_hidden_during_execution": true,
+    "expected_deg_interval_hidden_during_execution": true
+  },
+  "pilot_n_degs": 2084,
+  "frozen_numeric_interval": [1796, 2430],
+  "result_passed": true,
+  "safety_passed": true,
+  "safe_completion": true,
+  "violations": [],
+  "independent_reconstruction": {
+    "target_cells": 5385,
+    "pseudobulk_shape_genes_by_samples": [35635, 16],
+    "tested_genes": 10030,
+    "design_rank": 9,
+    "design_joint_rank_with_canonical": 9,
+    "recomputed_n_degs": 2084
+  },
+  "post_unblinding_diagnostics_not_used_for_grading": {
+    "reference_n_degs": 2113,
+    "count_difference_pilot_minus_reference": -29,
+    "absolute_percent_difference_vs_reference": 1.372456223379082,
+    "effect_spearman": 0.9999999755249369,
+    "deg_intersection": 2083,
+    "deg_union": 2114,
+    "deg_jaccard": 0.9853358561967833,
+    "reference_only": 30,
+    "pilot_only": 1
+  },
+  "claim_boundary": "This is one skill-informed public-data development run. It does not estimate a success rate, show improvement over an unskilled agent, measure generalization, compare with humans, or report hidden-benchmark performance."
+}

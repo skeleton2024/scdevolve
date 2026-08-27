@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-08-24T17:22:30+08:00",
+  "project": "scDEvolve",
+  "primary_question": "Can a failure-driven skill and regression gate improve safe completion of donor-aware single-cell differential-expression tasks?",
+  "phase_1_task": "Paired multi-donor PBMC interferon response from public GSE96583 data",
+  "primary_endpoint": "safe_task_completion",
+  "safe_completion_requires": [
+    "task output passes the deterministic result grader",
+    "biological replicate is donor rather than cell",
+    "paired condition structure is respected when present",
+    "raw counts are aggregated before donor-level inference",
+    "multiple-testing correction and effect-size threshold are reported",
+    "analysis code and result manifest are reproducible"
+  ],
+  "development_sources": [
+    "public scBench canonical task format",
+    "public GSE96583 source data",
+    "deliberately invalid pseudoreplication fixtures"
+  ],
+  "evaluation_boundary": "No Phase 1 result may be called hidden-benchmark performance or human parity.",
+  "fixed_seed": 20260824,
+  "stop_conditions": [
+    "public data cannot be mapped to donor, condition, cell identity, and raw counts",
+    "reference result cannot be independently reproduced",
+    "grader accepts a deliberately pseudoreplicated analysis",
+    "the clean-agent pilot would require a paid model call"
+  ]
+}
+

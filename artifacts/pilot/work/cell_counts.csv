@@ -1,0 +1,17 @@
+ind,stim,n_cells,meets_min_cells,eligible_complete_pair
+101,ctrl,202,True,True
+101,stim,253,True,True
+1015,ctrl,779,True,True
+1015,stim,671,True,True
+1016,ctrl,369,True,True
+1016,stim,329,True,True
+1039,ctrl,126,True,True
+1039,stim,165,True,True
+107,ctrl,209,True,True
+107,stim,169,True,True
+1244,ctrl,415,True,True
+1244,stim,290,True,True
+1256,ctrl,390,True,True
+1256,stim,375,True,True
+1488,ctrl,295,True,True
+1488,stim,348,True,True

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "pilot": "clean-agent blinded pilot",
+  "started_at_utc": "2026-08-24T12:28:36.784263+00:00",
+  "inspected": [
+    "configs/task_gse96583_cd14_ifnb.json",
+    "artifacts/data/gse96583_inspection.json",
+    "learning/01_为什么DEG数量正确仍可能是错的.md",
+    "pyproject.toml",
+    "data/raw/gse96583/* (the six frozen raw matrix, barcode, gene, and metadata files)",
+    "documented runtime signatures of scdevolve.data.load_metadata/load_genes/load_counts/sha256",
+    "installed package versions and public PyDESeq2 constructor signatures"
+  ],
+  "decisions": [
+    "Treat donor column 'ind' as the independent biological replicate.",
+    "Use the frozen singlet CD14+ Monocyte target and stim-versus-ctrl contrast from the task JSON.",
+    "Require both donor conditions to have at least the configured minimum number of cells.",
+    "Sum raw counts within donor-condition; never average normalized cell expression.",
+    "Fit a negative-binomial paired donor-aware model with an explicit full-rank matrix encoding ~ ind + stim.",
+    "Test the stim coefficient against ctrl, apply BH to all finite tested-gene p-values without independent filtering, then apply strict post-hoc padj and absolute log2-fold-change cutoffs.",
+    "Use Ensembl ID as the primary key and retain gene symbols only as annotations."
+  ],
+  "commands_run": [
+    "Get-Content -Raw on the four authorized task/inspection/learning/pyproject files; Get-ChildItem only on data/raw/gse96583",
+    ".venv\\Scripts\\python.exe -c <documented helper signatures and installed versions>",
+    ".venv\\Scripts\\python.exe -c <permitted helper output schemas/shapes and raw count dtype>",
+    ".venv\\Scripts\\python.exe artifacts\\pilot\\work\\run_pilot.py"
+  ],
+  "execution_completed": true,
+  "limitations": [
+    "Cell-type and singlet labels are submitter-provided; this run does not independently validate biological annotations.",
+    "Inference is limited to the eligible donor pairs in this frozen batch-2 dataset.",
+    "Reported log2 fold changes are unshrunk PyDESeq2 coefficient estimates.",
+    "No expected result, grader, reference output, or prior implementation was inspected or compared."
+  ],
+  "completed_at_utc": "2026-08-24T12:29:49.212976+00:00",
+  "self_checks": {
+    "pseudobulk_nonnegative_integer": true,
+    "design_full_rank": true,
+    "design_rank": 9,
+    "design_columns": 9,
+    "bh_recomputation_matches_pydeseq2": true,
+    "result_rows_equal_tested_genes": true,
+    "n_degs_recomputed_from_in_memory_result": 2084,
+    "persisted_pseudobulk_nonnegative_integer": true,
+    "persisted_design_full_rank": true,
+    "persisted_design_rank": 9,
+    "persisted_design_columns": 9,
+    "persisted_is_deg_matches_threshold_recomputation": true,
+    "n_degs_recomputed_from_persisted_result_table": 2084
+  },
+  "outputs_created": [
+    "artifacts/pilot/work/cell_counts.csv",
+    "artifacts/pilot/work/pseudobulk_counts.csv",
+    "artifacts/pilot/work/sample_metadata.csv",
+    "artifacts/pilot/work/design_matrix.csv",
+    "artifacts/pilot/work/tested_genes.csv",
+    "artifacts/pilot/work/primary_results.csv",
+    "artifacts/pilot/work/pilot_manifest.json",
+    "artifacts/pilot/work/trajectory.json"
+  ]
+}

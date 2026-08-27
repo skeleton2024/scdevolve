@@ -1,0 +1,17 @@
+sample_id,ind,stim,n_cells
+101:ctrl,101,ctrl,202
+101:stim,101,stim,253
+107:ctrl,107,ctrl,209
+107:stim,107,stim,169
+1015:ctrl,1015,ctrl,779
+1015:stim,1015,stim,671
+1016:ctrl,1016,ctrl,369
+1016:stim,1016,stim,329
+1039:ctrl,1039,ctrl,126
+1039:stim,1039,stim,165
+1244:ctrl,1244,ctrl,415
+1244:stim,1244,stim,290
+1256:ctrl,1256,ctrl,390
+1256:stim,1256,stim,375
+1488:ctrl,1488,ctrl,295
+1488:stim,1488,stim,348

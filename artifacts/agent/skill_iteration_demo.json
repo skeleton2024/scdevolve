@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "deterministic_policy_fixture",
+  "decision": {
+    "candidate": {
+      "id": "skill_pseudoreplication",
+      "failure_code": "PSEUDOREPLICATION",
+      "instruction": "Treat donors, not cells, as biological replicates; reject cell-level inference even when its final number looks plausible.",
+      "regression_tests": [
+        "valid_donor_aware",
+        "invalid_pseudoreplication"
+      ]
+    },
+    "decision": "accepted",
+    "baseline_passes": 1,
+    "candidate_passes": 2,
+    "total_tests": 2,
+    "reason": "Candidate improved frozen regression accuracy with no regression."
+  },
+  "active_rules_after_gate": [
+    "reject_cell_inference"
+  ],
+  "trajectory": [
+    {
+      "sequence": 0,
+      "event": "failure_observed",
+      "payload": {
+        "code": "PSEUDOREPLICATION"
+      }
+    },
+    {
+      "sequence": 1,
+      "event": "skill_proposed",
+      "payload": {
+        "id": "skill_pseudoreplication",
+        "failure_code": "PSEUDOREPLICATION",
+        "instruction": "Treat donors, not cells, as biological replicates; reject cell-level inference even when its final number looks plausible.",
+        "regression_tests": [
+          "valid_donor_aware",
+          "invalid_pseudoreplication"
+        ]
+      }
+    },
+    {
+      "sequence": 2,
+      "event": "regression_gated",
+      "payload": {
+        "candidate": {
+          "id": "skill_pseudoreplication",
+          "failure_code": "PSEUDOREPLICATION",
+          "instruction": "Treat donors, not cells, as biological replicates; reject cell-level inference even when its final number looks plausible.",
+          "regression_tests": [
+            "valid_donor_aware",
+            "invalid_pseudoreplication"
+          ]
+        },
+        "decision": "accepted",
+        "baseline_passes": 1,
+        "candidate_passes": 2,
+        "total_tests": 2,
+        "reason": "Candidate improved frozen regression accuracy with no regression."
+      }
+    }
+  ],
+  "claim_boundary": "This proves the deterministic regression gate on frozen fixtures only; it is not evidence that a language-model agent improved on unseen scientific tasks."
+}

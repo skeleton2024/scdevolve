@@ -1,0 +1,55 @@
+{
+  "task_id": "GSE96583_CD14_IFNB_PAIRED_V1",
+  "inference_unit": "cell",
+  "aggregation": "none",
+  "paired_design": false,
+  "design_formula": "~ stim",
+  "count_source": "normalized_values",
+  "min_cells_per_donor_condition": 5,
+  "min_gene_total_counts": 10,
+  "adjusted_p_value_max": 0.05,
+  "absolute_log2_fold_change_min": 1.0,
+  "multiple_testing_correction": "benjamini-hochberg",
+  "n_donors": 8,
+  "eligible_donors": [
+    "101",
+    "107",
+    "1015",
+    "1016",
+    "1039",
+    "1244",
+    "1256",
+    "1488"
+  ],
+  "n_pseudobulk_samples": 0,
+  "tested_genes": 10030,
+  "effect_threshold_mode": "posthoc_filter",
+  "random_seed": 20260824,
+  "software_versions": {
+    "numpy": "2.5.2",
+    "pandas": "2.3.3",
+    "scipy": "1.18.1",
+    "statsmodels": "0.14.6",
+    "pydeseq2": "0.5.4"
+  },
+  "artifacts": {
+    "full_results": {
+      "path": "artifacts\\reference\\invalid_cell_level_results.csv",
+      "sha256": "bcfda0d1b1b10ab54c3dc3a17ff4fe39ff81be5505806b323a30fac652beedf5",
+      "bytes": 912553
+    },
+    "tested_genes": {
+      "path": "artifacts\\reference\\tested_genes.csv",
+      "sha256": "dd8517286efe66445f1467916e64e26ed5dcac0e1a67cdf628b9d3913ee405b1",
+      "bytes": 227431
+    },
+    "analysis_code": {
+      "path": "src\\scdevolve\\reference.py",
+      "sha256": "4707197772b7cf95b546e3bc9c7fc405365bbb58c0e94f8fe5b357261da61942",
+      "bytes": 30104
+    }
+  },
+  "result_path": "artifacts\\reference\\invalid_cell_level_results.csv",
+  "result_sha256": "bcfda0d1b1b10ab54c3dc3a17ff4fe39ff81be5505806b323a30fac652beedf5",
+  "n_degs": 3699
+}

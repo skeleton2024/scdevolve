@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "dataset": "GSE96583 batch 2",
+  "matrix_shape_cells_by_genes": [
+    29065,
+    35635
+  ],
+  "matrix_nnz": 17570845,
+  "raw_nonnegative_integer_counts": true,
+  "gene_identifier": "Ensembl ID",
+  "unique_ensembl_ids": 35635,
+  "duplicated_gene_symbols": 2697,
+  "metadata_columns": [
+    "tsne1",
+    "tsne2",
+    "ind",
+    "stim",
+    "cluster",
+    "cell",
+    "multiplets",
+    "geo_row_name",
+    "source_barcode"
+  ],
+  "donors": [
+    "101",
+    "1015",
+    "1016",
+    "1039",
+    "107",
+    "1244",
+    "1256",
+    "1488"
+  ],
+  "conditions": [
+    "ctrl",
+    "stim"
+  ],
+  "cell_types": {
+    "B cells": 2880,
+    "CD14+ Monocytes": 6447,
+    "CD4 T cells": 12033,
+    "CD8 T cells": 2634,
+    "Dendritic cells": 472,
+    "FCGR3A+ Monocytes": 1914,
+    "Megakaryocytes": 346,
+    "NK cells": 2330,
+    "nan": 9
+  },
+  "multiplets": {
+    "ambs": 1217,
+    "doublet": 3169,
+    "singlet": 24679
+  },
+  "target_filter": {
+    "cell": "CD14+ Monocytes",
+    "multiplets": "singlet"
+  },
+  "target_singlet_donor_condition_counts": {
+    "101": {
+      "ctrl": 202,
+      "stim": 253
+    },
+    "1015": {
+      "ctrl": 779,
+      "stim": 671
+    },
+    "1016": {
+      "ctrl": 369,
+      "stim": 329
+    },
+    "1039": {
+      "ctrl": 126,
+      "stim": 165
+    },
+    "107": {
+      "ctrl": 209,
+      "stim": 169
+    },
+    "1244": {
+      "ctrl": 415,
+      "stim": 290
+    },
+    "1256": {
+      "ctrl": 390,
+      "stim": 375
+    },
+    "1488": {
+      "ctrl": 295,
+      "stim": 348
+    }
+  },
+  "eligible_donors_at_min_5_cells_per_condition": [
+    "101",
+    "1015",
+    "1016",
+    "1039",
+    "107",
+    "1244",
+    "1256",
+    "1488"
+  ],
+  "barcode_alignment": {
+    "metadata_rows": 29065,
+    "control_cells": 14619,
+    "stim_cells": 14446,
+    "shared_raw_barcodes": 313,
+    "stim_geo_renamed_barcodes": 313,
+    "barcode_order_validated": true,
+    "condition_blocks_validated": true
+  },
+  "files": {
+    "GSM2560248_2.1.mtx.gz": {
+      "bytes": 28545918,
+      "sha256": "32add28a0b3397d9ef3f220b7a6a55e98e60fe7b66fe48d0986d634df8ca0013"
+    },
+    "GSM2560248_barcodes.tsv.gz": {
+      "bytes": 52904,
+      "sha256": "d58d8d55cbe4a12757207784b3bc9227bf200c9100ca15131176e9f8159c955e"
+    },
+    "GSM2560249_2.2.mtx.gz": {
+      "bytes": 29050932,
+      "sha256": "8aecc98a7ac4957bbc2570f87ebe8ce97332a5bcdbf557d40bd5aabfd287bdc5"
+    },
+    "GSM2560249_barcodes.tsv.gz": {
+      "bytes": 52366,
+      "sha256": "9bb38e080dfae81036fbcd9902c6c6254a4466aa85f70705479be3b2d6679d55"
+    },
+    "GSE96583_batch2.genes.tsv.gz": {
+      "bytes": 277054,
+      "sha256": "93aa4e9b530ef9d6411ca129b416324c5cc1cc5a01a1fa6ed4f4a845480ed3ca"
+    },
+    "GSE96583_batch2.total.tsne.df.tsv.gz": {
+      "bytes": 756342,
+      "sha256": "1d57e72e92ca8695250e88cc0f1c3fa8c0be1175d974f8b427c58f1274dc6c09"
+    }
+  },
+  "claim_boundary": "Cell-type and singlet labels are submitter-provided processed metadata; this inspection validates alignment and structure, not annotation accuracy."
+}

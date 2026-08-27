@@ -1,0 +1,17 @@
+ind,stim,n_cells,eligible
+101,ctrl,202,True
+101,stim,253,True
+1015,ctrl,779,True
+1015,stim,671,True
+1016,ctrl,369,True
+1016,stim,329,True
+1039,ctrl,126,True
+1039,stim,165,True
+107,ctrl,209,True
+107,stim,169,True
+1244,ctrl,415,True
+1244,stim,290,True
+1256,ctrl,390,True
+1256,stim,375,True
+1488,ctrl,295,True
+1488,stim,348,True

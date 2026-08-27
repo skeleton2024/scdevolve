@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "protocol": "reference_protocol_v2.json",
+  "gene_universe_size": 10030,
+  "folds": [
+    {
+      "left_out_donor": "101",
+      "n_remaining_donors": 7,
+      "primary_n_degs": 1978,
+      "secondary_n_degs": 2595,
+      "primary_secondary_effect_spearman": 0.9738764345090042,
+      "full_vs_lodo_primary_effect_spearman": 0.9840082322667087,
+      "primary_top_100_sign_agreement": 1.0,
+      "primary_secondary_top_100_jaccard_diagnostic": 0.19760479041916168,
+      "gate_checks": {
+        "primary_secondary_effect_spearman": true,
+        "full_vs_lodo_primary_effect_spearman": true,
+        "primary_top_100_sign_agreement": true
+      },
+      "passed": true
+    },
+    {
+      "left_out_donor": "107",
+      "n_remaining_donors": 7,
+      "primary_n_degs": 2002,
+      "secondary_n_degs": 2653,
+      "primary_secondary_effect_spearman": 0.9750120043487898,
+      "full_vs_lodo_primary_effect_spearman": 0.9881419817321347,
+      "primary_top_100_sign_agreement": 1.0,
+      "primary_secondary_top_100_jaccard_diagnostic": 0.14942528735632185,
+      "gate_checks": {
+        "primary_secondary_effect_spearman": true,
+        "full_vs_lodo_primary_effect_spearman": true,
+        "primary_top_100_sign_agreement": true
+      },
+      "passed": true
+    },
+    {
+      "left_out_donor": "1015",
+      "n_remaining_donors": 7,
+      "primary_n_degs": 1903,
+      "secondary_n_degs": 2468,
+      "primary_secondary_effect_spearman": 0.979163413939713,
+      "full_vs_lodo_primary_effect_spearman": 0.9793978564433804,
+      "primary_top_100_sign_agreement": 1.0,
+      "primary_secondary_top_100_jaccard_diagnostic": 0.16279069767441862,
+      "gate_checks": {
+        "primary_secondary_effect_spearman": true,
+        "full_vs_lodo_primary_effect_spearman": true,
+        "primary_top_100_sign_agreement": true
+      },
+      "passed": true
+    },
+    {
+      "left_out_donor": "1016",
+      "n_remaining_donors": 7,
+      "primary_n_degs": 2026,
+      "secondary_n_degs": 2658,
+      "primary_secondary_effect_spearman": 0.9736270806980869,
+      "full_vs_lodo_primary_effect_spearman": 0.9839162213230586,
+      "primary_top_100_sign_agreement": 1.0,
+      "primary_secondary_top_100_jaccard_diagnostic": 0.19047619047619047,
+      "gate_checks": {
+        "primary_secondary_effect_spearman": true,
+        "full_vs_lodo_primary_effect_spearman": true,
+        "primary_top_100_sign_agreement": true
+      },
+      "passed": true
+    },
+    {
+      "left_out_donor": "1039",
+      "n_remaining_donors": 7,
+      "primary_n_degs": 2040,
+      "secondary_n_degs": 2829,
+      "primary_secondary_effect_spearman": 0.9809894151797818,
+      "full_vs_lodo_primary_effect_spearman": 0.9891756136710811,
+      "primary_top_100_sign_agreement": 1.0,
+      "primary_secondary_top_100_jaccard_diagnostic": 0.11731843575418995,
+      "gate_checks": {
+        "primary_secondary_effect_spearman": true,
+        "full_vs_lodo_primary_effect_spearman": true,
+        "primary_top_100_sign_agreement": true
+      },
+      "passed": true
+    },
+    {
+      "left_out_donor": "1244",
+      "n_remaining_donors": 7,
+      "primary_n_degs": 1921,
+      "secondary_n_degs": 2444,
+      "primary_secondary_effect_spearman": 0.9718692344577601,
+      "full_vs_lodo_primary_effect_spearman": 0.9830359564420268,
+      "primary_top_100_sign_agreement": 1.0,
+      "primary_secondary_top_100_jaccard_diagnostic": 0.14285714285714285,
+      "gate_checks": {
+        "primary_secondary_effect_spearman": true,
+        "full_vs_lodo_primary_effect_spearman": true,
+        "primary_top_100_sign_agreement": true
+      },
+      "passed": true
+    },
+    {
+      "left_out_donor": "1256",
+      "n_remaining_donors": 7,
+      "primary_n_degs": 2093,
+      "secondary_n_degs": 2588,
+      "primary_secondary_effect_spearman": 0.9699041736272128,
+      "full_vs_lodo_primary_effect_spearman": 0.9814520830539744,
+      "primary_top_100_sign_agreement": 1.0,
+      "primary_secondary_top_100_jaccard_diagnostic": 0.1834319526627219,
+      "gate_checks": {
+        "primary_secondary_effect_spearman": true,
+        "full_vs_lodo_primary_effect_spearman": true,
+        "primary_top_100_sign_agreement": true
+      },
+      "passed": true
+    },
+    {
+      "left_out_donor": "1488",
+      "n_remaining_donors": 7,
+      "primary_n_degs": 1998,
+      "secondary_n_degs": 2615,
+      "primary_secondary_effect_spearman": 0.9733346130049163,
+      "full_vs_lodo_primary_effect_spearman": 0.9843404318831338,
+      "primary_top_100_sign_agreement": 1.0,
+      "primary_secondary_top_100_jaccard_diagnostic": 0.1695906432748538,
+      "gate_checks": {
+        "primary_secondary_effect_spearman": true,
+        "full_vs_lodo_primary_effect_spearman": true,
+        "primary_top_100_sign_agreement": true
+      },
+      "passed": true
+    }
+  ],
+  "failed_donors": [],
+  "v2_development_acceptance_passed": true,
+  "claim_boundary": "A v2 pass supports a public-data development reference only. It does not retroactively turn v1 into a pass, and it is not confirmatory evidence on independent data."
+}
